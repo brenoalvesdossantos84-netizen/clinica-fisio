@@ -7,7 +7,7 @@ class Paciente(models.Model):
     ]
 
     nome_completo = models.CharField(max_length=150)
-    cpf = models.CharField(max_length=11, unique=True)
+    cpf = models.CharField(max_length=14, unique=True)
     data_nascimento = models.DateField()
     telefone = models.CharField(max_length=20)
     email = models.EmailField(blank=True)
